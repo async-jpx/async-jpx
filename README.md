@@ -1,19 +1,13 @@
-<div id="header" align="center">
-  <img src="./assests/cyberpunk_sky.gif" style="max-width: 80%;"/>
-</div>
+## Driss EL Khayyate
 
----
+AI software engineer based in Casablanca, Morocco.
 
-### **> RUN GREETINGS.EXE**
+I build agent-based applications and the full-stack products around them, mostly with LangGraph, FastAPI and Next.js. I started out in low-level programming with C and C++.
 
-Salutations, data-stream rider! I'm **Driss (alias: Spicy)**, a Software Engineer transmitting from the neon-drenched circuits of Casablanca. My core programming is wired for full-stack development, where I craft immersive digital realities.
+**Project**
 
-Think of me as a tech-ninja, wielding **Next.js** to sculpt dazzling front-end interfaces that would make a dystopian cityscape proud, and architecting scalable backend data-conduits with the power of **FastAPI**.
+[whisper-to-me](https://github.com/async-jpx/whisper-to-me): a macOS meeting notetaker that transcribes and summarises entirely on-device.
 
-But I'm not just slinging web code, oh no. My current obsession? Plunging into the ghost in the machine with **AI-driven applications**. I'm particularly fascinated by **agent-based architectures**, building complex digital consciousnesses to enhance business workflows – think less 'Skynet' and more 'highly efficient, digital co-pilot'. 🤖
+**Tools**
 
-My databanks are packed with a potent cocktail: the arcane arts of **low-level programming** (C/C++ still hums in my veins 👾) fused with the sleekest **modern web technologies**. This blend allows me to forge solutions that are not just innovative but also ruthlessly efficient.
-
-**System Status:** Highly adaptable, thrives in collaborative fireteams, and always jacked-in to contribute to high-impact projects across diverse digital battlegrounds. Let's decrypt some complex challenges and build something legendary together! 🌌
-
----
+Python, TypeScript, C/C++ · LangGraph, LangChain · FastAPI, PostgreSQL, Redis · React, Next.js · Docker
